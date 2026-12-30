@@ -1,6 +1,6 @@
 {
   "name": "hyoo_marked_app",
-  "version": "0.0.20261229153900",
+  "version": "0.0.20261230145439",
   "exports": {
     "node": {
       "import": "./node.mjs",
